@@ -1,0 +1,7 @@
+build/
+data/*.db
+data/*.log
+*.exe
+*.obj
+*.o
+.vscode/
